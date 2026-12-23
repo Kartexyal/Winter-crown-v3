@@ -1,0 +1,14 @@
+name: WinterCrown
+version: 1.0.0
+main: com.wintercrown.WinterCrownPlugin
+api-version: '1.21.11'
+author: Winter SMP
+description: One-of-a-kind Winter SMP crown with three king abilities.
+commands:
+  crown:
+    description: Manage and use the Winter Crown.
+    usage: /crown <give|remove|king|wrath|guard|vision>
+permissions:
+  wintercrown.admin:
+    description: Allows giving and removing the Winter Crown.
+    default: op
